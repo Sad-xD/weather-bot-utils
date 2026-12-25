@@ -39,6 +39,7 @@ module.exports = (data) => {
     ).toString("base64url");
 
     return {
+        ...data,
         jwt: unsignedToken + "." + signature
     };
 };
